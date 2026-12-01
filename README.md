@@ -34,16 +34,16 @@ and director are meant to come later from Wikidata. Those fields are often missi
 - Spring Boot 4.1.x
 - Java 25
 - PostgreSQL
-
-## Stack (proposed, not yet confirmed)
 - **Jsoup**: parse the Wikipedia HTML table (it doesn't expand `rowspan`, so we write that)
 - **Spring `RestClient`** to call the API; **Jackson** is handled by Spring automatically
 - **Spring JDBC (`JdbcClient`)** with plain SQL instead of JPA, to keep every step visible
 - **Flyway** for versioned SQL migrations
 - **Docker** to run Postgres locally
 - **Thymeleaf** for server-rendered pages (and the JSON-LD block), added after the data pipeline works
-- **Caffeine** caching and a **CDN**, added later if needed
-- A React/Node frontend is possible later by adding REST endpoints, but it is not part of the plan now
+
+## Optional / proposed
+- **Caffeine** caching and a **CDN**, added later if traffic or load calls for it
+- A **React/Node** frontend, possible later by adding REST endpoints to Spring Boot; not part of the plan now
 
 ## Open questions
 - Image source: the plan is to host local copies, but the source of the images is undecided.
